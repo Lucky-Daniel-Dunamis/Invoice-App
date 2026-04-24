@@ -1,0 +1,70 @@
+.card {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr auto auto auto;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--surface-color);
+  border-radius: 8px;
+  padding: 16px 24px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.card:hover {
+  border-color: var(--primary);
+}
+
+.id {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.25px;
+}
+
+.hash {
+  color: var(--primary);
+}
+
+.dueDate {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-tertiary);
+}
+
+.client {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-tertiary);
+  text-align: right;
+}
+
+.amount {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  color: var(--text-primary);
+  text-align: right;
+}
+
+.arrow {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto;
+    padding: 24px;
+    gap: 8px;
+  }
+
+  .id { grid-column: 1; grid-row: 1; }
+  .client { grid-column: 2; grid-row: 1; text-align: right; }
+  .dueDate { grid-column: 1; grid-row: 2; align-self: center; }
+  .amount { grid-column: 1; grid-row: 3; font-size: 20px; align-self: center; }
+  .arrow { grid-column: 2; grid-row: 3; justify-self: end; align-self: center; }
+  .card > :nth-child(5) { grid-column: 2; grid-row: 2; justify-self: end; }
+}

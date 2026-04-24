@@ -1,0 +1,42 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 20px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+  min-width: 104px;
+  justify-content: center;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.paid {
+  background-color: var(--status-paid-bg);
+  color: var(--status-paid-text);
+}
+.paid .dot {
+  background-color: var(--status-paid-text);
+}
+
+.pending {
+  background-color: var(--status-pending-bg);
+  color: var(--status-pending-text);
+}
+.pending .dot {
+  background-color: var(--status-pending-text);
+}
+
+.draft {
+  background-color: var(--status-draft-bg);
+  color: var(--status-draft-text);
+}
+.draft .dot {
+  background-color: var(--status-draft-text);
+}

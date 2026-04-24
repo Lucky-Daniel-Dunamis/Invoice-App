@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700&display=swap');
+
+:root {
+  /* Light Theme Variables */
+  --bg-color: #f8f8fb;
+  --surface-color: #ffffff;
+  --surface-hover: #f8f8fb;
+  --sidebar-bg: #373b53;
+  --text-primary: #0c0e16;
+  --text-secondary: #888eb0;
+  --text-tertiary: #858bb2;
+  --border-color: #dfe3fa;
+  --input-bg: #ffffff;
+  
+  /* Brand Colors */
+  --primary: #7c5dfa;
+  --primary-hover: #9277ff;
+  --danger: #ec5757;
+  --danger-hover: #ff9797;
+  --draft-bg: rgba(55, 59, 83, 0.05);
+  --draft-text: #373b53;
+  
+  /* Status Colors */
+  --status-paid-text: #33d69f;
+  --status-paid-bg: rgba(51, 214, 159, 0.05);
+  --status-pending-text: #ff8f00;
+  --status-pending-bg: rgba(255, 143, 0, 0.05);
+  --status-draft-text: var(--draft-text);
+  --status-draft-bg: var(--draft-bg);
+  
+  /* Shadows */
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 10px 15px -3px rgba(72, 84, 159, 0.1), 0 4px 6px -2px rgba(72, 84, 159, 0.05);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme='dark'] {
+  --bg-color: #141625;
+  --surface-color: #1e2139;
+  --surface-hover: #252945;
+  --sidebar-bg: #1e2139;
+  --text-primary: #ffffff;
+  --text-secondary: #dfe3fa;
+  --text-tertiary: #888eb0;
+  --border-color: #252945;
+  --input-bg: #1e2139;
+  
+  --draft-bg: rgba(223, 227, 250, 0.05);
+  --draft-text: #dfe3fa;
+  
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'League Spartan', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 { font-size: 32px; letter-spacing: -1px; }
+h2 { font-size: 20px; letter-spacing: -0.63px; }
+h3 { font-size: 16px; letter-spacing: -0.8px; }
+h4 { font-size: 12px; letter-spacing: -0.25px; }
+
+p, span, div, input, button {
+  font-family: 'League Spartan', sans-serif;
+}
+
+.body-1 { font-size: 12px; line-height: 1.25; font-weight: 500; }
+.body-2 { font-size: 11px; line-height: 1.6; font-weight: 500; }
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-tertiary);
+}
